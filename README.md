@@ -1,4 +1,8 @@
-## Hi there 👋
+# London Technology Hub
+
+London's Online Technology Hub for IT training, development and community
+
+
 
 <!--
 **ldntechhub/ldntechhub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
